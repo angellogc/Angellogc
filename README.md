@@ -1,16 +1,17 @@
-## Hi there 👋
+# ¡Hola! Soy Angello 👋
+🎓 Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
+🌱 Actualmente aprendiendo: Java, Kotlin, SQL y Spring Boot
+💡 Interesado en: Desarrollo Mobile y Backend
 
-<!--
-**angellogc/Angellogc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Tecnologías & Herramientas
 
-Here are some ideas to get you started:
+| Categoría | Tecnologías / Herramientas |
+| :--- | :--- |
+| **Lenguajes** | `Java` `Kotlin` `C#` `SQL` |
+| **Bases de Datos** | `MySQL` `Oracle` `MongoDB` |
+| **Plataformas & Entornos** | `Android Studio` `IntelliJ IDEA` `VS Code` `Visual Studio` |
+| **Control de Versiones** | `Git` `GitHub` |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 www.linkedin.com/in/angello-e-guevara-castro-4b554128b
+
+
