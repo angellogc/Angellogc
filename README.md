@@ -1,7 +1,7 @@
 # ¡Hola! Soy Angello 👋
 🎓 Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
 🌱 Actualmente aprendiendo: Java, Kotlin, SQL y Spring Boot
-💡 Interesado en: Desarrollo Mobile y Backend
+💡 Apasionado por el desarrollo de software
 
 ### 🛠️ Tecnologías & Herramientas
 
