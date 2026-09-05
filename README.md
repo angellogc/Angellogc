@@ -1,6 +1,8 @@
 # ¡Hola! Soy Angello 👋
 🎓 Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
+
 🌱 Actualmente aprendiendo: Java, Kotlin, SQL y Spring Boot
+
 💡 Apasionado por el desarrollo de software
 
 ### 🛠️ Tecnologías & Herramientas
@@ -14,6 +16,6 @@
 
 ### 📌 Próximos Proyectos en Desarrollo / Destacados 
 
-📫 www.linkedin.com/in/angello-e-guevara-castro-4b554128b
+📫 **LinkedIn:** [Mi Perfil de LinkedIn](https://www.linkedin.com/in/angello-e-guevara-castro-4b554128b)
 
 
