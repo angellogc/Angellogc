@@ -12,6 +12,8 @@
 | **Plataformas & Entornos** | `Android Studio` `IntelliJ IDEA` `VS Code` `Visual Studio` |
 | **Control de Versiones** | `Git` `GitHub` |
 
+### 📌 Próximos Proyectos en Desarrollo / Destacados 
+
 📫 www.linkedin.com/in/angello-e-guevara-castro-4b554128b
 
 
